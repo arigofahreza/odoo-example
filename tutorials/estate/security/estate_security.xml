@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Group: Estate Manager -->
+    <record id="group_estate_manager" model="res.groups">
+        <field name="name">Estate Manager</field>
+        <field name="implied_ids" eval="[(6, 0, [ref('base.group_user')])]"/>
+    </record>
+
+    <!-- Group: Estate User -->
+    <record id="group_estate_user" model="res.groups">
+        <field name="name">Estate User</field>
+        <field name="implied_ids" eval="[(6, 0, [ref('base.group_user')])]"/>
+    </record>
+
+</odoo>
